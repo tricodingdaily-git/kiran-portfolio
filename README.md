@@ -17,7 +17,7 @@ Editable static HTML + CSS + vanilla JavaScript + JSON. No ChatGPT, API key, sub
 - Do not place employer datasets, tokens, private resume, phone, CTC, address or sensitive documents in this public-ready folder.
 
 ## GitHub Pages (only after reviewing and approving publication)
-The local Git repo is separate and has no remote. Review private career-history notes before publishing. Use a new **public** repository called `kiran-portfolio` under `tricodingdaily-git` only if Kiran approves.
+The reviewed portfolio has been published with Kiran's approval to the dedicated public repository [tricodingdaily-git/kiran-portfolio](https://github.com/tricodingdaily-git/kiran-portfolio). The local `main` branch tracks `origin/main`. Review private career-history notes before changing career-history details; they must never be uploaded. The commands below are useful for recovery or a fresh setup, not required again for the active repository.
 
 ```powershell
 git status
@@ -30,7 +30,7 @@ git branch -M main
 git remote add origin https://github.com/tricodingdaily-git/kiran-portfolio.git
 git push -u origin main
 ```
-Create remote on GitHub first (do not initialize with extra files). In GitHub Settings → Pages → Deploy from a branch: select `main` and `/(root)`. Expected address after successful deployment is `https://tricodingdaily-git.github.io/kiran-portfolio/`. Verify actual live link before adding to resume or LinkedIn. Relative paths support this subpath automatically. No deployment or remote change has been made.
+For a fresh repository only, create the remote on GitHub first (do not initialize with extra files). In GitHub Settings → Pages → Deploy from a branch: select `main` and `/(root)`. Expected address after successful deployment is `https://tricodingdaily-git.github.io/kiran-portfolio/`. Verify actual live link before adding to resume or LinkedIn. Relative paths support this subpath automatically. The live site is [https://tricodingdaily-git.github.io/kiran-portfolio/](https://tricodingdaily-git.github.io/kiran-portfolio/). GitHub Pages is enabled on `main` from root; GitHub Actions validation succeeded. The public profile links to the site.
 Do not publish private review notes, personally identifying contact details, or full private resume. A separate user-approved public resume PDF can be added later.
 ## Preview verification — 29 Dec 2026
 
@@ -39,7 +39,7 @@ Do not publish private review notes, personally identifying contact details, or 
 - Browser review: desktop hero visually inspected; Explore link navigated to projects; first project architecture expanded. 390×844 mobile viewport visually inspected, no obvious overflow; viewport restored and preview left open.
 - All three GitHub repository pages were publicly available in a web check. Streamlit demo availability remains unverified; the card is labelled accordingly.
 - User-approved HD portrait is active (1001x1325, original 329535 bytes). Old thumbnail is excluded from Git and updated ZIP archives.
-- First release is local and has not been published. The user's separate review notes contain career history discrepancies to resolve before any push.
+- First release is published with only the reviewed source files. Separate private review notes remain local and excluded from the repository.
 
 - Certification details in data/profile.json include the verified Databricks issuer, dates, public credential ID and official Show credential link. Actual issuer badge asset: assets/databricks-genai-badge.png, retrieved directly from the public verified credential Badge tab (570x792 PNG). Its original asset source is https://templates.images.credential.net/17613129875092573230567689119660.png . The verification page shows issued Aug 31, 2026 and expires Aug 31, 2028.
 
@@ -52,7 +52,7 @@ Install Node.js 24 LTS (or Node 18+) and Git for Windows if not already installe
 1. Open the portfolio folder. Before changing files, copy the dated source ZIP to a safe backup location or make a new dated copy. Do not overwrite your only backup.
 2. Edit data/profile.json in VS Code. Add a project by duplicating a complete object in projects; change title, type, description, tags, architecture, details and repo. For a live demo, include both demo and demoLabel. Use public HTTPS links only. Keep certificate information truthful and update the public credential link if renewed.
 3. Save. Run npm.cmd test, then npm.cmd start (or Start_Portfolio.cmd). Open http://127.0.0.1:4173, refresh and test nav, project links/architecture, portrait, certification link and mobile width. Fix any failure before committing.
-4. When publication has been separately approved and origin is configured, check git status and git diff. Stage only intended public files, inspect git diff --cached --name-only, then commit with a meaningful message and git push. Never add private notes, employer data, financial information, private resume or secrets. No automatic upload by this local app.
+4. When publication has been separately approved and origin is configured, check git status and git diff. Stage only intended public files, inspect git diff --cached --name-only, then commit with a meaningful message and git push. Never add private notes, employer data, financial information, private resume or secrets. No automatic upload by this local app. For future CLI pushes, the first authenticated `git push` may ask you to sign in through Git Credential Manager; select the correct GitHub account and review permissions. Do not paste any personal access token into source files or chat.
 
 ### Preview or data error
 
