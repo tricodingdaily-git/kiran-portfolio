@@ -1,0 +1,13 @@
+{
+  "name": "kiran-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static, local-first portfolio; no framework or external dependencies",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test tests/portfolio.test.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

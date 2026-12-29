@@ -1,0 +1,161 @@
+{
+  "name": "Venkat Sai Kiran Adapa",
+  "heroName": [
+    "Venkat Sai",
+    "Kiran Adapa"
+  ],
+  "role": "Data Engineer · Databricks & Lakehouse",
+  "kicker": "Build trusted data. Unlock intelligence.",
+  "lead": "Engineering reliable ETL, quality-first data pipelines and practical AI applications.",
+  "portrait": "assets/profile-hd.jpg",
+  "portraitAlt": "Venkat Sai Kiran Adapa, high-resolution professional portrait",
+  "linkedin": "https://www.linkedin.com/in/venkata2464/",
+  "github": "https://github.com/tricodingdaily-git",
+  "location": "Hyderabad, India",
+  "about": "I am a data engineering and quality professional with 10+ years of overall ETL, data validation and QA experience, including 3+ years of recent hands-on data engineering. I build reliable pipelines and make complex data easier to trust, use and understand.",
+  "aboutDetail": "My interests bring together Databricks, PySpark, SQL, Python, Delta Lake, Airflow and grounded AI applications. My approach prioritizes testability, data reconciliation and clear operational outcomes.",
+  "metrics": [
+    {
+      "value": "10+",
+      "label": "Years overall",
+      "note": "ETL, data & quality"
+    },
+    {
+      "value": "80%",
+      "label": "Reconciliation effort reduced",
+      "note": "Reported career achievement"
+    },
+    {
+      "value": "~5M",
+      "label": "Rows validated",
+      "note": "Data-quality work"
+    },
+    {
+      "value": "~50",
+      "label": "Defects resolved",
+      "note": "Data-quality work"
+    }
+  ],
+  "skills": [
+    {
+      "title": "Data engineering",
+      "items": [
+        "Databricks",
+        "PySpark",
+        "Delta Lake",
+        "ETL / ELT",
+        "SQL",
+        "Python",
+        "Airflow"
+      ]
+    },
+    {
+      "title": "Quality & reliability",
+      "items": [
+        "Data reconciliation",
+        "ETL validation",
+        "Data quality",
+        "Pipeline troubleshooting",
+        "Testing"
+      ]
+    },
+    {
+      "title": "Cloud & practical AI",
+      "items": [
+        "AWS S3",
+        "ADLS",
+        "Vector search",
+        "RAG",
+        "Mosaic AI",
+        "MLflow"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Lakehouse AI Knowledge Assistant",
+      "type": "01 / RAG APPLICATION",
+      "description": "A local-first question-answering assistant for documents with ingestion, retrieval and cited responses.",
+      "tags": [
+        "FastAPI",
+        "Streamlit",
+        "FAISS",
+        "Delta Lake",
+        "RAG"
+      ],
+      "architecture": [
+        "Documents → ingestion",
+        "Chunking + embeddings",
+        "FAISS retrieval / optional lakehouse",
+        "Grounded answer + citations"
+      ],
+      "details": "Demonstrates the local retrieval pipeline and document versioning. See the public repository for current validation and deployment plans.",
+      "repo": "https://github.com/tricodingdaily-git/databricks_ai_assistant",
+      "demo": "https://tricodingdaily-lakehouse-ai.streamlit.app",
+      "demoLabel": "Demo (availability unverified)"
+    },
+    {
+      "title": "Databricks Document + Data Assistant",
+      "type": "02 / DATA & DOCUMENTS",
+      "description": "Databricks-native assistant for documents and mixed tabular files, with grounded citations and SQL-verified calculations.",
+      "tags": [
+        "Databricks",
+        "Unity Catalog",
+        "Delta Lake",
+        "AI Search",
+        "SQL"
+      ],
+      "architecture": [
+        "Files → Unity Catalog landing",
+        "Bronze versions → Silver documents & typed data",
+        "Gold chunks → AI Search retrieval",
+        "RAG / SQL routing → Databricks app"
+      ],
+      "details": "Repository reports 20/20 evaluation questions and 8/8 app checks against a synthetic dataset. Retrieval is used for evidence, SQL for calculations; unsupported requests are refused. See source for details and limits.",
+      "repo": "https://github.com/tricodingdaily-git/databricks_document_data_assistant"
+    },
+    {
+      "title": "Data Job Market Lakehouse",
+      "type": "03 / ANALYTICS PIPELINE",
+      "description": "A data lakehouse tracking Data Engineer, Data Analyst and Data QA vacancies across India and remote-global sources.",
+      "tags": [
+        "Databricks",
+        "Delta Lake",
+        "GitHub Actions",
+        "Python",
+        "AI/BI"
+      ],
+      "architecture": [
+        "Public job APIs → JSON + manifests",
+        "Unity Catalog landing → Bronze raw",
+        "Silver current, events & observations",
+        "Gold daily snapshots → AI/BI dashboard"
+      ],
+      "details": "Repository reports a gold/DQ proof snapshot of 245 canonical silver jobs on 22 Dec 2026. Dashboard published within the workspace; scheduled execution was not yet enabled in the recorded status. See repository for coverage limits and current status.",
+      "repo": "https://github.com/tricodingdaily-git/databricks_data_job_market_lakehouse"
+    }
+  ],
+  "experience": [
+    {
+      "period": "CURRENT",
+      "title": "Senior Associate Data Engineer",
+      "company": "MassMutual India",
+      "description": "Data engineering, ETL/ELT, Databricks, PySpark, Delta Lake and pipeline quality."
+    },
+    {
+      "period": "EARLIER EXPERIENCE",
+      "title": "ETL and Data Validation",
+      "company": "Financial services and technology projects",
+      "description": "SQL-based reconciliation, data warehouse testing, quality engineering and defect analysis."
+    }
+  ],
+  "certification": {
+    "title": "Databricks Certified Generative AI Engineer Associate",
+    "issuer": "Databricks",
+    "period": "Issued August 31, 2026 | Expires August 31, 2028",
+    "credentialId": "192781505",
+    "credentialUrl": "https://credentials.databricks.com/43815542-2977-4897-ba86-b5783b027a8f",
+    "topics": "Generative AI | RAG | Vector Search | Model Evaluation"
+  },
+  "updated": "2026-12-29"
+}

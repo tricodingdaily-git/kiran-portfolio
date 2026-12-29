@@ -1,0 +1,9 @@
+REVIEW_NOTES.md
+*.log
+.env*
+node_modules/
+private/
+*.zip
+assets/resume-private.pdf
+preview-*.png
+assets/profile.jpg
